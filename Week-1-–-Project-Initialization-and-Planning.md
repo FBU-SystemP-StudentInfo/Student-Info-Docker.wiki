@@ -31,7 +31,7 @@ This page serves as the official Week 1 check-in report submitted via GitHub Wik
 - Define team communication and GitHub workflow
 [#6](https://github.com/FBU-SystemP-StudentInfo/Student-Info-Docker/issues/6)
 - Verify local development environments (Ubuntu, Docker, Git)
-[#7](https://github.com/FBU-SystemP-StudentInfo/Student-Info-Docker/issues/7
+[#7](https://github.com/FBU-SystemP-StudentInfo/Student-Info-Docker/issues/7)
 
 ## Contributions
 **Student 1 – Project Manager**
