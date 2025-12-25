@@ -27,11 +27,11 @@ Docker Compose was selected to manage multi-container services, enabling coordin
 ## Docker Hub Publishing Strategy
 Docker images were decided to be published as public repositories on Docker Hub to allow instructors and reviewers to easily pull and test the system.
 
-##Image Versioning Strategy
+## Image Versioning Strategy
 Docker images are tagged using week-based tags (e.g., week2) to clearly reflect development progress and ensure version traceability.
 
-##Environment Variable Management
+## Environment Variable Management
 All database connection parameters are managed through environment variables defined in docker-compose.yml to avoid hardcoded credentials and improve security.
 
-##Service Naming and Networking
+## Service Naming and Networking
 Docker service names are used as internal hostnames to simplify container-to-container communication within the Docker Compose network.
