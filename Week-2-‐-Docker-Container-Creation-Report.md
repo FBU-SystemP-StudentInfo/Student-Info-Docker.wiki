@@ -5,10 +5,15 @@ Week 2 focused on containerization, Docker Compose configuration, and Docker Hub
 ## Completed Activities
 
 -Dockerfile created for the C++ application (Student 2)
+
 -docker-compose.yml configured for PostgreSQL and C++ services
+
 -Initial Docker images built and pushed to Docker Hub
+
 -README.md updated with Docker usage instructions and Docker Hub links
+
 -Active use of GitHub issues, milestones, and project board
+
 -Pull Requests reviewed and merged into the develop branch
 
 ## Team Contributions
