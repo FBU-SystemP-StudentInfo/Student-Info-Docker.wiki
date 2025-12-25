@@ -17,7 +17,7 @@ Project documentation is maintained using Markdown files (README.md, INSTALL.md,
 ## Team Communication
 Weekly meetings are documented in the GitHub Wiki to ensure transparency and maintain a clear record of discussions and decisions.
 
-
+--
 
 ## Week 2 – Containerization and Deployment Decisions
 
