@@ -13,13 +13,13 @@ Week 2 focused on containerization, Docker Compose configuration, and Docker Hub
 
 ## Team Contributions
 
--Student 1 – Project Manager
+Student 1 – Project Manager
 Managed the GitHub repository, reviewed Pull Requests, updated documentation, and prepared the Week 2 Wiki report.
 
--Student 2 – Docker & DevOps Engineer
+Student 2 – Docker & DevOps Engineer
 Implemented the Dockerfile, configured Docker Compose, and managed Docker Hub image publishing.
 
--Student 3 – C++ Developer
+Student 3 – C++ Developer
 Verified C++ application build and database connectivity inside Docker containers.
 
 ## Docker Hub Repositories
