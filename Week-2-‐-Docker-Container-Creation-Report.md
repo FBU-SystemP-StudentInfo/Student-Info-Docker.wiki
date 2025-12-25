@@ -39,12 +39,16 @@ https://hub.docker.com/r/sudeulufer/student-cpp-app
 
 ## Project Status
 
-Week 2 objectives have been successfully completed.
-The project is ready to proceed to Week 3: C++ Application Development.
+-Week 2 objectives have been successfully completed.
+
+-The project is ready to proceed to Week 3: C++ Application Development.
 
 ## Next Steps (Week 3)
 
 -Implement database connection layer in C++
+
 -Develop CRUD operations
+
 -Add unit and integration tests
+
 -Update Docker images with application logic
