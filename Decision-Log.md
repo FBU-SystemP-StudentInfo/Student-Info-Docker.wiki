@@ -35,3 +35,61 @@ All database connection parameters are managed through environment variables def
 
 ## Service Naming and Networking
 Docker service names are used as internal hostnames to simplify container-to-container communication within the Docker Compose network.
+
+--
+
+## Week 3 – C++ Application Development and Testing Decisions
+
+## C++ Application Architecture
+The C++ application was structured using a layered architecture to separate concerns and improve maintainability.
+Database connection logic, business logic, and application entry points were separated into distinct source and header files under src/ and include/ directories.
+This decision improves code readability, simplifies testing, and supports future feature expansion.
+
+## Database Connection Strategy
+The PostgreSQL connection was implemented using libpqxx as the official C++ client library.
+Database connection parameters (host, port, database name, user, password) are injected via environment variables instead of hardcoded values.
+
+This approach ensures portability across environments and aligns with container-based deployment best practices.
+
+## CRUD Implementation Scope
+For Week 3, the scope of the C++ application was limited to basic CRUD operations:
+Create student record
+List student records
+Update student record
+Delete student record
+Advanced features such as pagination and role-based access were intentionally deferred to keep the implementation aligned with the Week 3 milestone requirements.
+
+## Error Handling and Logging
+Basic error handling was implemented using try-catch blocks to capture database and runtime errors.
+Meaningful error messages are printed to standard output to assist debugging during containerized execution.
+This decision prioritizes application stability and debuggability during early development stages.
+
+## Testing Strategy
+
+A basic test execution strategy was adopted for Week 3.
+The C++ application was built and executed inside the Docker container to verify:
+Successful compilation
+Correct database connectivity
+Proper execution of CRUD operations
+Test outputs were recorded and documented as test results to provide verifiable evidence of correct functionality.
+
+## Test Results Documentation
+Instead of relying solely on verbal confirmation, test results were documented using:
+Terminal command outputs
+Execution logs from the Docker container
+These results were added to the project documentation to ensure transparency and allow instructors to reproduce the tests.
+
+## Pull Request and Verification Policy
+All Week 3 development tasks were completed via feature branches and merged into the develop branch through pull requests.
+Each pull request required review and verification before merging to ensure correctness and compliance with project standards.
+This policy enforces accountability and consistent code quality across the team.
+
+
+## Docker Image Update Policy
+After validating the C++ application functionality, Docker images were rebuilt and re-tested locally.
+Only verified images were considered ready for future tagging and publishing.
+This decision prevents unstable or unverified builds from being propagated.
+
+
+
+
