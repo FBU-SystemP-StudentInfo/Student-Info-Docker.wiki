@@ -1,4 +1,4 @@
-Date:06.01.2026
+Date: 06.01.2026
 
 ## Attendees
 
