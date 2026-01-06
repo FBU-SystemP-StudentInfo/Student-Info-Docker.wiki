@@ -16,9 +16,9 @@ Task Ownership
 
 -Nisa Askar: Final application fixes if required by test/CI results
 
--Expected Deliverables (Week 4)
+Expected Deliverables (Week 4)
 
-Week 4 wiki pages completed
+-Week 4 wiki pages completed
 
 -Verified Docker images/tags on Docker Hub
 
