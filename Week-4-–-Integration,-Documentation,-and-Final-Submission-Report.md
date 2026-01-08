@@ -1,35 +1,70 @@
-Week 4 focuses on finalizing deliverables, verifying CI/Docker workflows, and preparing for the final merge to main.
+## Overview
 
-Completed / In Progress Activities
+Week 4 focused on finalizing all project deliverables, validating Docker and CI workflows, completing documentation, and preparing the project for final release. All planned technical and organizational tasks for the final week have been completed, and the project has reached a release-ready state.
 
--Wiki documentation for Week 4 is being prepared (meeting notes, decision log updates, progress report).
+## Completed Activities
 
--CI workflows are expected to remain green on develop and all PRs.
+-Week 4 Wiki documentation was completed, including:
 
--Docker images and tags will be verified on Docker Hub (planned).
+-Meeting notes
 
-Task Ownership
+-Decision log
 
--Begüm Günaydın: Wiki completion + reporting
+-Weekly progress report
 
--Hesna Sude Ulufer: Docker/CI final checks + preparation for final merge
+-All CI workflows were verified and remained green on the develop branch.
 
--Nisa Askar: Final application fixes if required by test/CI results
+-All open Pull Requests were reviewed, approved, and merged.
 
-Expected Deliverables (Week 4)
+-Docker images for the PostgreSQL service and the C++ application were verified on Docker Hub with final tags.
 
--Week 4 wiki pages completed
+-The project board and milestones were reviewed and finalized.
 
--Verified Docker images/tags on Docker Hub
+-Final merge from develop to main was successfully completed.
 
--Final merge to main (end of Week 4)
+-A release tag was created after the final merge to main.
 
--Release tag created after final merge to main (end of Week 4)
+## Task Ownership and Contributions
 
-Next Steps
+Begüm Günaydın (Student 1):
 
--Wait for Student 2 and Student 3 to finish Week 4 technical tasks.
+-Completed Week 4 Wiki documentation
 
--Review/merge PRs into develop.
+-Prepared and finalized weekly and final reports
 
--Perform final merge to main and create release tag at the end of Week 4.
+-Managed Pull Request reviews and final merges
+
+-Coordinated release creation
+
+Hesna Sude Ulufer (Student 2):
+
+-Performed final Docker and CI/CD checks
+
+-Verified Docker images and tags on Docker Hub
+
+-Supported final merge readiness
+
+Nisa Askar (Student 3):
+
+-Verified application stability through final testing
+
+-Applied minor fixes based on CI and test results
+
+-Supported validation of the final Docker image
+
+## Delivered Outputs (Week 4)
+
+-Week 4 Wiki pages completed
+
+-Docker images verified and publicly available on Docker Hub
+
+-All Pull Requests merged and project board closed
+
+-Final merge to main branch completed
+
+-Release tag (v1.0) created
+
+## Final Status
+
+All project requirements have been successfully fulfilled.
+The system is fully deployable via Docker Compose, and all documentation and release artifacts are complete. The project is considered finalized and ready for evaluation.
